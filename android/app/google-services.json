@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82049329612",
+    "project_id": "my-flutter-fcm-project",
+    "storage_bucket": "my-flutter-fcm-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82049329612:android:eb09954ffaf369ec899569",
+        "android_client_info": {
+          "package_name": "com.hyunseo.advanced_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCh-f4ETZMckuU2sZ4-ttJxNLdgLvGyH7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
